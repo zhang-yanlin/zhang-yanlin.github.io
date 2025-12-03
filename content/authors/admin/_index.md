@@ -104,9 +104,9 @@ social:
   - icon: google-scholar # Alternatively, use `google-scholar` icon from `ai` icon pack
     icon_pack: ai
     link: https://scholar.google.com/citations?user=qhO_nfcAAAAJ&hl=en&oi=sra
-  # - icon: github
-  #   icon_pack: fab
-  #   link: https://github.com/gcushen
+  - icon: github
+    icon_pack: fab
+    link: https://github.com/ylinzhang12
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/zhang-yanlin/
@@ -115,7 +115,7 @@ social:
   # and uncomment the lines below.
   - icon: cv
     icon_pack: ai
-    link: uploads/Zhang_Yanlin_CV_Sep2025.pdf
+    link: uploads/Yanlin_Zhang_CV_Dec2025_updated.pdf
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true

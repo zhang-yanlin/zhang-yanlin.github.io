@@ -18,8 +18,9 @@ image:
 #     icon_pack: fab
 #     name: Follow
 #     url: https://twitter.com/georgecushen
-url_code: ''
-url_pdf: ''
+url_code: 'https://github.com/ylinzhang12/TGSIM-trajectory-pipeline'
+url_pdf: 'publication/trr24_tgsim/TRR24_TGSIM.pdf'
+url_dataset: 'https://data.transportation.gov/browse?q=TGSIM&sortBy=relevance&page=1&pageSize=20'
 url_slides: ''
 url_video: ''
 

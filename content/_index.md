@@ -160,6 +160,7 @@ sections:
       title: News
       subtitle: ''
       text: |-
+        * [ Oct. 2025 ] I presented "Stochastic Shockwave Dynamics in First-Order Traffic Flow" at *the 2025 INFORMS Annual Meeting*.
         * [ Apr. 2025 ] Our paper on the [discretionary lane-changing decisions analysis using the Third Generation Simulation (TGSIM) dataset](https://journals.sagepub.com/doi/10.1177/03611981251318329) has been published by *Transportation Research Record*.
         * [ Jan. 2025 ] Our paper on the [data collection and trajectory extraction of the Third Generation Simulation (TGSIM) dataset](https://journals.sagepub.com/doi/10.1177/03611981241257257) has been published by *Transportation Research Record*.
         * [ Jan. 2025 ] Two of our research papers on interaction dynamics of human and highly automated vehicles and traffic jam dynamics have been selected for presentation at *the 2025 TRB Annual Meeting*.
