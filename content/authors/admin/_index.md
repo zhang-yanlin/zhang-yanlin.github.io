@@ -42,6 +42,6 @@ highlight_name: true
 
 I am an Applied Scientist at Uber, where I build machine learning models to make large-scale mobility and delivery systems safer. My interests include predicting risk and measuring the impact of safety interventions.
 
-At the University of Illinois Urbana-Champaign, I worked with Alireza Talebpour on driver behavior around automated vehicles. I used vehicle trajectories to examine how drivers follow and pass, developed [synthetic control methods](/project/graph-sc/) to estimate how they might have responded under different conditions, and modeled [how uncertainty in traffic density affects the movement of queues](/project/stochastic-shockwaves/).
+During my Ph.D. at the University of Illinois Urbana-Champaign, I worked with Prof. Alireza Talebpour to understand uncertainty in mixed-autonomy traffic across scales, from individual driving decisions to the dynamics of congestion. My empirical work drew on behavioral science, using controlled car-following experiments and naturalistic trajectory data to examine how drivers respond to autonomous vehicles. I also developed methods to [estimate how drivers might have responded under different conditions](/project/graph-sc/) and to reconstruct plausible trajectories from partial observations. At the macroscopic scale, I formulated a [stochastic traffic flow model](/project/stochastic-shockwaves/) that describes how shockwaves propagate and merge when the initial traffic density is uncertain.
 
 *Updated December 2026*
