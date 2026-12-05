@@ -7,7 +7,7 @@ role: Applied Scientist
 organizations:
   - name: Uber
     url: https://www.uber.com/
-bio: I use machine learning to study transportation safety at Uber.
+bio: I build machine learning models to make large-scale mobility and delivery systems safer at Uber.
 interests:
   - Machine learning for transportation safety
   - Risk prediction and model evaluation
@@ -15,7 +15,7 @@ interests:
   - Stochastic traffic flow
 education:
   courses:
-    - course: Ph.D., Computational Science and Engineering (CSE) concentration
+    - course: Ph.D. in Transportation, Computational Science and Engineering
       institution: University of Illinois Urbana-Champaign
       year: 2026
     - course: M.Sc. in Transportation Systems Analysis and Planning
@@ -40,8 +40,8 @@ social:
 highlight_name: true
 ---
 
-I am an Applied Scientist at Uber, where I use machine learning to study transportation safety. I’m interested in how to predict risk and how to measure whether a change improves safety.
+I am an Applied Scientist at Uber, where I build machine learning models to make large-scale mobility and delivery systems safer. My interests include predicting risk and measuring the impact of safety interventions.
 
-At the University of Illinois Urbana-Champaign, I worked with Alireza Talebpour to study how people drive around automated vehicles. I used vehicle trajectories to examine how drivers follow and pass, developed [synthetic control methods](/project/graph-sc/) to estimate how they might have responded under different conditions, and studied [how uncertainty in traffic density affects the movement of queues](/project/stochastic-shockwaves/).
+At the University of Illinois Urbana-Champaign, I worked with Alireza Talebpour on driver behavior around automated vehicles. I used vehicle trajectories to examine how drivers follow and pass, developed [synthetic control methods](/project/graph-sc/) to estimate how they might have responded under different conditions, and modeled [how uncertainty in traffic density affects the movement of queues](/project/stochastic-shockwaves/).
 
 *Updated December 2026*

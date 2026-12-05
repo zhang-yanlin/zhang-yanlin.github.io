@@ -8,8 +8,6 @@ url_pdf: https://arxiv.org/pdf/2610.23022
 links:
   - name: arXiv
     url: https://arxiv.org/abs/2610.23022
-  - name: TSL presentation
-    url: https://easychair.org/smart-program/TSLConference2026/
 ---
 
 A queue boundary travels as vehicles arrive and depart. Its path depends on how cars were distributed along the road to begin with. In my doctoral work with Alireza Talebpour, I studied this dependence in the Lighthill–Whitham–Richards traffic-flow model.

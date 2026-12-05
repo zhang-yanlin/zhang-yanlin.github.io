@@ -16,7 +16,4 @@ projects:
 - opencf
 featured: true
 url_code: https://github.com/sungyong-chung/OpenCF-Benchmark
-links:
-- name: Award shortlist
-  url: https://www.itsc2026naplestalentportal.com/wp-content/uploads/2026/09/ITSC2026_booklet.pdf#page=75
 ---
