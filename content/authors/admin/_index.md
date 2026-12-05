@@ -17,7 +17,7 @@ education:
   courses:
     - course: Ph.D. research in Transportation Engineering and Computational Science and Engineering
       institution: University of Illinois Urbana-Champaign
-      year: Dissertation defended, 2026
+      year: defended September 2026
     - course: M.Sc. in Transportation Systems Analysis and Planning
       institution: Northwestern University
       year: 2021
@@ -36,7 +36,7 @@ social:
     link: https://www.linkedin.com/in/zhang-yanlin/
   - icon: cv
     icon_pack: ai
-    link: /uploads/Yanlin_Zhang_CV.pdf
+    link: /uploads/yanlin-zhang-cv.pdf
 highlight_name: true
 ---
 
@@ -44,4 +44,4 @@ I am an Applied Scientist II at Uber, where I work on transportation safety. My 
 
 I defended my doctoral dissertation at the University of Illinois Urbana-Champaign in September 2026, advised by Alireza Talebpour. I used vehicle trajectories to study how people follow and pass automated vehicles. That work led me to ask how to [estimate what a driver might have done under different conditions](/project/graph-sc/), and how [uncertainty in traffic density changes where congestion forms](/project/stochastic-shockwaves/).
 
-[Download my CV (PDF)](/uploads/Yanlin_Zhang_CV.pdf) · Updated December 2026
+[Download my CV (PDF)](/uploads/yanlin-zhang-cv.pdf) · Updated December 2026
