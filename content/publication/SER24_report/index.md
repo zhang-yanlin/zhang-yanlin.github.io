@@ -18,7 +18,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2024-12-08T00:00:00Z'
-doi: 'https://doi.org/10.36501/0197-9191/24-026'
+doi: '10.36501/0197-9191/24-026'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2024-12-08T00:00:00Z'
@@ -29,8 +29,8 @@ publishDate: '2024-12-08T00:00:00Z'
 publication_types: ['report']
 
 # Publication name and optional abbreviated publication name.
-publication: 
-publication_short: 
+publication: 'Illinois Center for Transportation, report FHWA-ICT-24-023'
+publication_short: 'Illinois Center for Transportation'
 
 abstract: The concept of self-enforcing roadways (SER) has been proposed as a speed management strategy to achieve harmony in drivers’ speed selection and to address safety issues associated with excessive speeding. While numerous examples of SER implementation exist outside of the United States (particularly in European countries), this concept is fairly new in the United States. Only a few states in the U.S. have explored the possibility of implementing SER and evaluated its potential impacts on roadway safety. Accordingly, this study aims at (1) providing a comprehensive review of the literature on SER implementation and impact assessment across the world and (2) examining how roadway elements influence operating speeds and, consequently, crash outcomes, in Illinois, shedding light on the potential impact of roadway design and features on crash severity. A specific before-and-after study is required to analyze carefully the impacts of various SER strategies on safety in the state of Illinois.
 
@@ -67,8 +67,7 @@ image:
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
-  - []
+projects: [self-enforcing-streets]
 
 # # Slides (optional).
 # #   Associate this publication with Markdown slides.

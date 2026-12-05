@@ -26,7 +26,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2025-01-08T00:00:00Z'
-doi: 'https://doi.org/10.1177/03611981241257257'
+doi: '10.1177/03611981241257257'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2025-01-08T00:00:00Z'

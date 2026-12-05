@@ -1,5 +1,5 @@
 ---
-title: 'Can the Waymo Open Motion Dataset Support Realistic Behavioral Modeling? A Validation Study with Naturalistic Trajectories'
+title: 'Close Look into the Spatial-Temporal Distribution of Speed, Lane Changes, and Heavy Vehicles in a Congested Freeway Weaving Section'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -19,7 +19,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2025-02-08T00:00:00Z'
-doi: 'https://doi.org/10.1177/03611981241264272'
+doi: '10.1177/03611981241264272'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2025-02-08T00:00:00Z'
@@ -27,7 +27,7 @@ publishDate: '2025-02-08T00:00:00Z'
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
 # Enter a publication type from the CSL standard.
-publication_types: ['article']
+publication_types: ['journal']
 
 # Publication name and optional abbreviated publication name.
 publication: In *Transportation Research Record*

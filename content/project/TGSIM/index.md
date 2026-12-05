@@ -2,7 +2,7 @@
 title: The Third Generation SIMulation Data (TGSIM)
 summary:  A unique dataset providing accurate L0 to L3 trajectory data, enabling an in-depth exploration of the effects of automated driving systems on human behavior.
 tags:
-  - Trajecotry Data
+  - Trajectory Data
   - Traffic Flow Modeling
 date: '2023-12-31T00:00:00Z'
 
@@ -19,7 +19,7 @@ image:
 #     name: Follow
 #     url: https://twitter.com/georgecushen
 url_code: 'https://github.com/ylinzhang12/TGSIM-trajectory-pipeline'
-url_pdf: 'publication/trr24_tgsim/TRR24_TGSIM.pdf'
+url_pdf: '/publication/trr24_tgsim/TRR24_TGSIM.pdf'
 url_dataset: 'https://data.transportation.gov/browse?q=TGSIM&sortBy=relevance&page=1&pageSize=20'
 url_slides: ''
 url_video: ''
@@ -64,4 +64,4 @@ Extracting multiple vehicle trajectories from video data raises a set of methodo
 ## Impact and Contribution
 This data collection and processing approach enabled us to extract more than 11,000 vehicle-kilometers of high-fidelity trajectory data from 14 hours of video footage. My contributions not only facilitated the development of a data processing pipeline that is of precision but also paved the way for a deeper understanding of automated driving systems' impact on traffic flow and human behaviors. 
 
-The datasets, poised to be released to the research community by June 2024 through the USDOT data portal.
+The [TGSIM datasets are available from the U.S. Department of Transportation](https://data.transportation.gov/browse?q=TGSIM).

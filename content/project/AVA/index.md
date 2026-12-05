@@ -3,6 +3,7 @@ title: Automated Vehicles for All (AVA)
 summary: A systematic and scalable approach to the safe integration of cooperative automated vehicles (CAVs) into the nation’s transportation system. 
 tags:
   - Automated Driving Systems
+  - Safety
   - Safety Testing
 date: '2023-11-16T00:00:00Z'
 

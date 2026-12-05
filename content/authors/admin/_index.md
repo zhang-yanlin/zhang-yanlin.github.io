@@ -1,127 +1,47 @@
 ---
-# Display name
 title: Yanlin Zhang
-
-# # Name pronunciation (optional)
-# name_pronunciation: Chien Shiung Wu
-
-# Full name (for SEO)
 first_name: Yanlin
 last_name: Zhang
-
-# Status emoji
-status:
-  icon: ☕️
-
-# Is this the primary user of the site?
 superuser: true
-
-# Role/position/tagline
-role: Ph.D. Candidate
-
-# Organizations/Affiliations to show in About widget
+role: Applied Scientist II, Safety Science
 organizations:
-  - name: University of Illinois, Urbana-Champaign
-    url: https://illinois.edu/
-
-# Short bio (displayed in user profile at end of posts)
-bio: My research interests lies in the intersection of behavioral science and mixed autonomy traffic flow.
-
-# Interests to show in About widget
+  - name: Uber
+    url: https://www.uber.com/
+bio: I study transportation safety, driver behavior, and uncertainty in traffic models.
 interests:
-  - Artificial Intelligence in Transportation
-  - Connected and Automated Vehicles
-  - Behavioral Science in Mixed Autonomy Traffic
-  - Traffic Flow Theory
-
-# Education to show in About widget
+  - Transportation safety
+  - Causal inference
+  - Human and automated driving
+  - Stochastic traffic flow
 education:
   courses:
-    - course: Ph.D. in Transportation Engineering & Computational Science and Engineering
-      institution: University of Illinois, Urbana-Champaign
-      year: Expected 2026
-    - course: M.Sc. in Transportation System Analysis and Planning
+    - course: Ph.D. research in Transportation Engineering and Computational Science and Engineering
+      institution: University of Illinois Urbana-Champaign
+      year: Dissertation defended, 2026
+    - course: M.Sc. in Transportation Systems Analysis and Planning
       institution: Northwestern University
       year: 2021
     - course: B.Eng. in Traffic Engineering (Highest Honors)
       institution: Tongji University
       year: 2020
-
-# # Skills
-# # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
-# skills:
-#   - name: Technical
-#     items:
-#       - name: Python
-#         description: ''
-#         percent: 80
-#         icon: python
-#         icon_pack: fab
-#       - name: Data Science
-#         description: ''
-#         percent: 100
-#         icon: chart-line
-#         icon_pack: fas
-#       - name: SQL
-#         description: ''
-#         percent: 40
-#         icon: database
-#         icon_pack: fas
-#   - name: Hobbies
-#     color: '#eeac02'
-#     color_border: '#f0bf23'
-#     items:
-#       - name: Hiking
-#         description: ''
-#         percent: 60
-#         icon: person-hiking
-#         icon_pack: fas
-#       - name: Cats
-#         description: ''
-#         percent: 100
-#         icon: cat
-#         icon_pack: fas
-#       - name: Photography
-#         description: ''
-#         percent: 80
-#         icon: camera-retro
-#         icon_pack: fas
-
-# Social/Academic Networking
-# For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: '/#contact'
-  # - icon: twitter
-  #   icon_pack: fab
-  #   link: https://twitter.com/GeorgeCushen
-  #   label: Follow me on Twitter
-  #   display:
-  #     header: true
-  - icon: google-scholar # Alternatively, use `google-scholar` icon from `ai` icon pack
+  - icon: google-scholar
     icon_pack: ai
-    link: https://scholar.google.com/citations?user=qhO_nfcAAAAJ&hl=en&oi=sra
+    link: https://scholar.google.com/citations?user=qhO_nfcAAAAJ
   - icon: github
     icon_pack: fab
     link: https://github.com/ylinzhang12
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/zhang-yanlin/
-  # Link to a PDF of your resume/CV.
-  # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
-  # and uncomment the lines below.
   - icon: cv
     icon_pack: ai
-    link: uploads/Yanlin_Zhang_CV_Dec2025_updated.pdf
-
-# Highlight the author in author lists? (true/false)
+    link: /uploads/Yanlin_Zhang_CV.pdf
 highlight_name: true
 ---
 
-Yanlin's research focuses on modeling driving behaviors across various levels of autonomy (SAE L0 to L4) using synthetic and real-world data. This involves characterizing interactions between human drivers and connected automated vehicles (CAVs) to identify and evaluate changes in driving behavior. The goal is to enhance automated driving models and traffic management strategies, ultimately improving system-level safety and efficiency.
+I am an Applied Scientist II at Uber, where I work on transportation safety. My research asks how drivers respond to automated vehicles and how those interactions change the movement of traffic.
 
+I defended my doctoral dissertation at the University of Illinois Urbana-Champaign in September 2026, advised by Alireza Talebpour. I used vehicle trajectories to study how people follow and pass automated vehicles. That work led me to ask how to [estimate what a driver might have done under different conditions](/project/graph-sc/), and how [uncertainty in traffic density changes where congestion forms](/project/stochastic-shockwaves/).
 
-{style="text-align: justify;"}
+[Download my CV (PDF)](/uploads/Yanlin_Zhang_CV.pdf) · Updated December 2026

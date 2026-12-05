@@ -1,4 +1,4 @@
-baseURL = "https://yanlinzhang-tech.github.io/"
+baseURL = "https://zhang-yanlin.github.io/"
 
 [pagination]
   pagerSize = 10

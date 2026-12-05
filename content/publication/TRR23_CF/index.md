@@ -14,7 +14,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2024-05-25T00:00:00Z'
-doi: 'https://doi.org/10.1177/03611981231192999'
+doi: '10.1177/03611981231192999'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2024-05-25T00:00:00Z'

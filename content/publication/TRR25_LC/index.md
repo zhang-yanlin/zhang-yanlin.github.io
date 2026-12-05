@@ -16,7 +16,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2025-04-07T00:00:00Z'
-doi: 'https://doi.org/10.1177/03611981251318329'
+doi: '10.1177/03611981251318329'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2025-04-07T00:00:00Z'
@@ -44,7 +44,7 @@ featured: true
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'content/publication/TRR24_LC/zhang-et-al-2025-investigation-of-discretionary-lane-changing-decisions-insights-from-the-third-generation-simulation.pdf'
+url_pdf: '/publication/trr25_lc/TRR25_LC.pdf'
 url_code: ''
 url_dataset: 'https://data.transportation.gov/browse?q=TGSIM&sortBy=relevance&page=1&pageSize=20'
 url_poster: ''
