@@ -2,15 +2,15 @@ main:
   - name: News
     url: '#news'
     weight: 20
-  - name: Honors
-    url: '#honors'
-    weight: 25
   - name: Projects
     url: '#projects'
     weight: 30
   - name: Publications
     url: '#featured'
     weight: 50
+  - name: Honors
+    url: '#honors'
+    weight: 55
   - name: Contact
     url: '#contact'
     weight: 60

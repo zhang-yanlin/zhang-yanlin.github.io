@@ -18,7 +18,6 @@ sections:
         * **November 2026** · I deposited my doctoral dissertation at the University of Illinois Urbana-Champaign.
         * **October 2026** · We posted preprints on [stochastic traffic shockwaves](/publication/stochastic-shockwaves/), [synthetic control with redundant donors](/publication/graph-sc/), and [distance-dependent errors in vehicle trajectories](/publication/trajectory-measurement-errors/).
         * **September 2026** · I joined Uber as an Applied Scientist.
-        * **September 2026** · I defended my dissertation, *Uncertainty-Aware Characterization and Modeling of Mixed-Autonomy Traffic*, at Illinois.
         * **September 2026** · Our [OpenCF paper](/publication/opencf/) was shortlisted for the Best Paper Award at IEEE ITSC in Naples. Our group also presented the [Markov chain car-following model](/publication/mc-cf/) at MFTS in Naples.
         * **July 2026** · I presented our work on stochastic shockwave dynamics at the [INFORMS Transportation Science and Logistics Conference](https://mitsloan.mit.edu/faculty/academic-groups/about-2026-transportation-science-and-logistics-conference) at MIT.
         * **May 2026** · I received Gold Reviewer recognition from [ICML 2026](https://icml.cc/Conferences/2026/ProgramCommittee).
@@ -44,17 +43,6 @@ sections:
         * [ Oct. 2022 ] I presented our work on "Modeling the Impacts of Automated Vehicles on Mixed-autonomy Traffic Flow" at *the 2022 INFORMS Annual Meeting*.
 
         </details>
-  - block: markdown
-    id: honors
-    content:
-      title: Selected Honors
-      text: |-
-        * **NeurIPS Top Reviewer** · 2026
-        * **Best Paper Award shortlist** · [OpenCF](/publication/opencf/), IEEE Intelligent Transportation Systems Conference, 2026
-        * **Gold Reviewer** · International Conference on Machine Learning, 2026
-        * **[Conference Presentation Award](https://grad.illinois.edu/funding/conference-presentation-awards)** · Graduate College, University of Illinois Urbana-Champaign, 2026
-        * **[Best Poster Award](https://nextranspurdue.wixsite.com/ngts2024/awards)** · Next-Generation Transport Systems Conference, 2024
-        * **Charles E. DeLeuw Scholarship** · Department of Civil and Environmental Engineering, University of Illinois Urbana-Champaign, 2023
   - block: portfolio
     id: projects
     content:
@@ -98,9 +86,20 @@ sections:
       columns: '2'
       view: citation
   - block: markdown
+    id: honors
+    content:
+      title: Selected Honors
+      text: |-
+        * **NeurIPS Top Reviewer** · 2026
+        * **Best Paper Award shortlist** · [OpenCF](/publication/opencf/), IEEE Intelligent Transportation Systems Conference, 2026
+        * **Gold Reviewer** · International Conference on Machine Learning, 2026
+        * **[Conference Presentation Award](https://grad.illinois.edu/funding/conference-presentation-awards)** · Graduate College, University of Illinois Urbana-Champaign, 2026
+        * **[Best Poster Award](https://nextranspurdue.wixsite.com/ngts2024/awards)** · Next-Generation Transport Systems Conference, 2024
+        * **Charles E. DeLeuw Scholarship** · Department of Civil and Environmental Engineering, University of Illinois Urbana-Champaign, 2023
+  - block: markdown
     id: contact
     content:
       title: Contact
       text: |-
-        For professional inquiries, [message me on LinkedIn](https://www.linkedin.com/in/zhang-yanlin/).
+        yanlin at uber dot com · [LinkedIn](https://www.linkedin.com/in/zhang-yanlin/)
 ---

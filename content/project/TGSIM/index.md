@@ -20,8 +20,8 @@ image:
 #     url: https://twitter.com/georgecushen
 url_code: 'https://github.com/ylinzhang12/TGSIM-trajectory-pipeline'
 url_pdf: '/publication/trr24_tgsim/TRR24_TGSIM.pdf'
-url_dataset: 'https://data.transportation.gov/browse?q=TGSIM&sortBy=relevance&page=1&pageSize=20'
-url_slides: ''
+url_dataset: 'https://data.transportation.gov/stories/s/Third-Generation-Simulation-Data-TGSIM-/uwv8-dpvx/'
+url_slides: '/uploads/TRB2024_TGSIM_LC_Yanlin.pdf'
 url_video: ''
 
 # # Slides (optional).

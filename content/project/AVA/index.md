@@ -11,14 +11,9 @@ date: '2023-11-16T00:00:00Z'
 external_link: ''
 
 image:
-  caption: An exampel of data extraction pipeline
+  caption: An example of the data extraction pipeline
   focal_point: Smart
 
-# links:
-#   - icon: twitter
-#     icon_pack: fab
-#     name: Follow
-#     url: https://twitter.com/georgecushen
 url_code: 'https://github.com/ava-share'
 url_pdf: ''
 url_slides: ''
@@ -30,6 +25,9 @@ url_video: ''
 # #   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
 # #   Otherwise, set `slides = ""`.
 # slides: example
+links:
+  - name: Data portal
+    url: https://avadataportal.web.illinois.edu/visualization.html
 ---
 
 ## Project Overview

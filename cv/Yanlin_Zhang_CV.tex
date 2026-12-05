@@ -1,130 +1,462 @@
-% Public edition of Yanlin Zhang's September 2026 academic CV.
-% Compile with pdflatex twice.
-\documentclass[letterpaper,11pt]{article}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
-\usepackage[margin=0.78in,top=0.72in,bottom=0.79in]{geometry}
-\usepackage{xcolor,enumitem,fancyhdr,hyperref}
-\input{glyphtounicode}
-\pdfgentounicode=1
-\definecolor{ink}{HTML}{172A39}
-\definecolor{teal}{HTML}{155863}
-\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdfauthor={Yanlin Zhang},pdftitle={Yanlin Zhang | Curriculum Vitae},pdfsubject={Updated December 2026}}
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%	The MIT License (MIT)
+%
+%	Copyright (c) 2021 Jitin Nair
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%
+%
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+%----------------------------------------------------------------------------------------
+%	DOCUMENT DEFINITION
+%----------------------------------------------------------------------------------------
+
+% article class because we want to fully customize the page and not use a cv template
+\documentclass[a4paper,12pt]{article}
+
+%----------------------------------------------------------------------------------------
+%	FONT
+%----------------------------------------------------------------------------------------
+
+% % fontspec allows you to use TTF/OTF fonts directly
+% \usepackage{fontspec}
+% \defaultfontfeatures{Ligatures=TeX}
+
+% % modified for ShareLaTeX use
+% \setmainfont[
+% SmallCapsFont = Fontin-SmallCaps.otf,
+% BoldFont = Fontin-Bold.otf,
+% ItalicFont = Fontin-Italic.otf
+% ]
+% {Fontin.otf}
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES
+%----------------------------------------------------------------------------------------
+\usepackage{url}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2.5pt}
-\raggedright
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\footnotesize\sffamily Yanlin Zhang\quad /\quad Curriculum vitae}
-\fancyfoot[R]{\footnotesize\sffamily December 2026\quad /\quad \thepage}
-\newcommand{\CVsection}[1]{\par\addvspace{9pt}{\Large\sffamily\bfseries\color{ink}#1}\par\vspace{1pt}{\color{teal}\hrule}\vspace{4pt}}
-\newcommand{\subhead}[1]{\par\addvspace{5pt}{\sffamily\bfseries\color{teal}#1}\par}
-\newcommand{\entry}[3]{\par\addvspace{3pt}\textbf{#1}\hfill {\small #2}\par\nopagebreak #3\par}
-\newcommand{\work}[3]{\item #1. \href{#3}{\emph{#2}}.}
-\setlist[itemize]{leftmargin=1.2em,topsep=2pt,itemsep=2.5pt,parsep=0pt}
-\setlist[enumerate]{leftmargin=1.8em,topsep=2pt,itemsep=3pt,parsep=0pt}
+\setlength{\parskip}{.32\baselineskip plus 1pt}
+
+%other packages for formatting
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[scale=0.9]{geometry}
+
+%tabularx environment
+\usepackage{tabularx}
+
+%for lists within experience section
+\usepackage{enumitem}
+\setlist{topsep=3pt,partopsep=0pt,parsep=0pt}
+\setlist[enumerate]{before={\interlinepenalty=10000}}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+%to prevent spillover of tabular into next pages
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+
+%custom \section
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+
+%CV Sections inspired by:
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{7pt}
+\titlespacing*{\subsection}{0pt}{7pt}{4pt}
+\setlength{\emergencystretch}{1em}
+
+%for publications
+\usepackage[
+  style=authoryear,
+  sorting=ynt,
+  maxbibnames=99,   % no truncation in bibliography
+  maxcitenames=99,  % no truncation in citations either
+  minbibnames=1,
+  mincitenames=1
+]{biblatex}
+% \usepackage[backend=biber,style=authoryear,maxbibnames=99,giveninits=false]{biblatex}
+
+\newcommand*{\cvnamepart}[1]{%
+  \ifboolexpr{test {\ifdefstring{\namepartfamily}{Zhang}} and
+                test {\ifdefstring{\namepartgiven}{Yanlin}}}
+    {\textbf{#1}}{#1}}
+\renewcommand*{\mkbibnamegiven}[1]{\cvnamepart{#1}}
+\renewcommand*{\mkbibnamefamily}[1]{\cvnamepart{#1}}
+
+\newcommand{\cvcite}[1]{%
+  \citeauthor{#1} (\citeyear{#1}).
+  \textit{\citetitle{#1}}.
+}
+
+
+% Always print full author lists — no "et al."
+\setcounter{maxnames}{99}
+\setcounter{minnames}{1}
+
+%Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour,pdfauthor={Yanlin Zhang},pdftitle={Yanlin Zhang - Curriculum Vitae}}
+
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+
+
+%for social icons
+\usepackage{fontawesome5}
+
+%debug page outer frames
+%\usepackage{showframe}
+
+
+% job listing environments
+\newenvironment{jobshort}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    \end{tabularx}
+    }
+    {
+    }
+
+\newenvironment{joblong}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt,label=--]
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    }
+
+
+%----------------------------------------------------------------------------------------
+%	BEGIN DOCUMENT
+%----------------------------------------------------------------------------------------
 \begin{document}
-{\fontsize{30}{32}\selectfont\sffamily\bfseries\color{ink}Yanlin Zhang}\par
-{\large Applied Scientist \enspace /\enspace Uber}\par
-\href{https://zhang-yanlin.github.io/}{Personal website}\quad
-\href{https://scholar.google.com/citations?user=qhO_nfcAAAAJ}{Google Scholar}\quad
-\href{https://github.com/ylinzhang12}{GitHub}\quad
-\href{https://www.linkedin.com/in/zhang-yanlin/}{LinkedIn}
-\CVsection{Appointments}
-\entry{Uber}{September 2026--present}{Applied Scientist.}
-\entry{University of Illinois Urbana-Champaign}{2021--2026}{Graduate Research Assistant, Department of Civil and Environmental Engineering. Studied driver behavior, causal inference, and stochastic traffic flow.}
-\entry{Northwestern University}{2020--2021}{Graduate Research Assistant. Studied integrated bike-sharing and transit network design.}
-\CVsection{Education}
-\entry{University of Illinois Urbana-Champaign}{2021--2026}{Ph.D. in Transportation Engineering. Dissertation defended in September 2026 and deposited in November 2026.\par
-\emph{Uncertainty-Aware Characterization and Modeling of Mixed-Autonomy Traffic: From Driver Behavior to Stochastic Traffic Flow}. Advisor: Alireza Talebpour.}
-\entry{Northwestern University}{2020--2021}{M.Sc. in Transportation Systems Analysis and Planning.}
-\entry{Tongji University}{2016--2020}{B.Eng. in Traffic Engineering, Highest Honors.}
-\CVsection{Honors and awards}
-\begin{itemize}
-\item \textbf{Top Reviewer}, Conference on Neural Information Processing Systems (NeurIPS), 2026.
-\item \textbf{Best Paper Award shortlist}, IEEE International Conference on Intelligent Transportation Systems (ITSC), 2026. Co-authored paper: \emph{OpenCF}.
-\item \textbf{Gold Reviewer}, International Conference on Machine Learning (ICML), 2026.
-\item \textbf{Conference Presentation Award}, Graduate College, University of Illinois Urbana-Champaign, 2026.
-\item \textbf{Best Poster Award}, Next-Generation Transport Systems Conference (NGTS-4), 2024.
-\item \textbf{Charles E. DeLeuw Scholarship}, Civil and Environmental Engineering, University of Illinois Urbana-Champaign, 2023.
-\item Outstanding Graduate Award of Shanghai, 2020. National Scholarship, 2017.
+
+% non-numbered pages
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%	TITLE
+%----------------------------------------------------------------------------------------
+
+% \begin{tabularx}{\linewidth}{ @{}X X@{} }
+% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
+% \raisebox{-0.05\height}\faGithub\ username \ | \
+% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
+% \end{tabularx}
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\Huge{Yanlin Zhang} \\[7.5pt]
+
+{\sloppy % allows stretching so everything stays on one line
+\small
+{\raisebox{-0.05\height}{\faEnvelope}\ yanlin at uber dot com} \ $|$ \
+\href{https://github.com/ylinzhang12}{\raisebox{-0.05\height}{\faGithub}\ ylinzhang12} \ $|$ \
+\href{https://www.linkedin.com/in/zhang-yanlin}{\raisebox{-0.05\height}{\faLinkedin}\ zhang-yanlin} \ $|$ \
+\href{https://zhang-yanlin.github.io/}{\raisebox{-0.05\height}{\faGlobe}\ Personal Website} \ $|$ \
+\href{https://scholar.google.com/citations?user=qhO_nfcAAAAJ\&hl=en\&oi=ao}{\raisebox{-0.05\height}{\faGoogle}\ Google Scholar}
+\par
+}
+\end{tabularx}
+
+\section{Education}
+
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+
+2021 -- 2026
+& \textbf{Ph.D., Computational Science and Engineering (CSE) concentration},
+University of Illinois Urbana--Champaign \\
+& \textit{Thesis: Uncertainty-Aware Characterization and Modeling of Mixed-Autonomy Traffic: From Driver Behavior to Stochastic Traffic Flow} \\[8pt]
+
+
+2020 -- 2021
+& \textbf{M.Sc. in Transportation Systems Analysis and Planning}, Northwestern University \\
+[8pt]
+
+2016 -- 2020
+& \textbf{B.Eng. in Traffic Engineering (Highest Honors)}, Tongji University \\
+
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCE SECTIONS
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	PUBLICATIONS
+%----------------------------------------------------------------------------------------
+\section{Professional Experience}
+\begin{jobshort}{Applied Scientist, Uber}{September 2026 -- present}
+\end{jobshort}
+Machine learning for transportation safety.
+
+\section{Publications}
+
+\noindent\textit{Note: “$\alpha$–$\beta$” means alphabetical author ordering. }
+
+\begin{refsection}
+
+\subsection*{Peer-reviewed publications}
+\begin{enumerate}[label={J\arabic*.}, leftmargin=*, itemsep=2pt]
+
+  \item \fullcite{zhang2025investigation}
+
+  \item \fullcite{zhang2024characterizing}
+
+  \item \fullcite{li2025close}
+
+  \item ($\alpha$–$\beta$) \fullcite{ammourah2025introduction}
+
+\end{enumerate}
+
+\subsection*{Conference paper and technical report}
+\begin{enumerate}[label={R\arabic*.}, leftmargin=*, itemsep=2pt]
+  \item \fullcite{opencf2026}
+  \item \fullcite{Talebpour2024SelfEnforcingStreets}
+
+\end{enumerate}
+\subsection*{Preprints and manuscripts}
+\begin{enumerate}[label={U\arabic*.}, leftmargin=*, itemsep=2pt]
+\item \fullcite{Zhang2026StochasticLWR}
+\item \fullcite{Zhang2026MotionGraph}
+  \item \fullcite{Zhang2026GraphSC}
+  \item \fullcite{trajectorymeasurementerrors2026}
+
+  \item \fullcite{zhang2025can}
+
+
+    \item \fullcite{Chung2026MCCF}
+
+
+\end{enumerate}
+\end{refsection}
+
+% ---------------------------------------------------------
+% Honors & Awards
+% ---------------------------------------------------------
+\section{Honors \& Awards}
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+
+  \item Top Reviewer, Annual Conference on Neural Information Processing Systems (NeurIPS) (2026)
+
+  \item Best Paper Award shortlist, IEEE International Conference on Intelligent Transportation Systems (ITSC), for \emph{OpenCF} (2026)
+
+
+  \item Conference Presentation Award, Graduate College, University of Illinois Urbana--Champaign (2026)
+
+  \item Gold Reviewer, International Conference on Machine Learning (ICML) (2026)
+
+  \item Best Poster Award, NGTS-4 Conference, Purdue University (2024)
+
+  \item Charles E. DeLeuw Scholarship, Department of Civil and Environmental Engineering, University of Illinois Urbana--Champaign (2023)
+
+  \item Outstanding Graduate Award of Shanghai (2020)
+
+  \item National Scholarship (2017)
+
 \end{itemize}
 
-\newpage
-\CVsection{Publications and manuscripts}
-\subhead{Journal articles}
-\begin{enumerate}
-\work{\textbf{Y. Zhang}, A. Talebpour, H. S. Mahmassani, and S. H. Hamdar}{Investigation of Discretionary Lane-Changing Decisions: Insights From the Third Generation Simulation (TGSIM) Dataset}{https://doi.org/10.1177/03611981251318329} Transportation Research Record 2679(6), 364--380 (2025).
-\work{N. Li, H. S. Mahmassani, \textbf{Y. Zhang}, A. Talebpour, and S. H. Hamdar}{Close Look into the Spatial-Temporal Distribution of Speed, Lane Changes, and Heavy Vehicles in a Congested Freeway Weaving Section}{https://doi.org/10.1177/03611981241264272} Transportation Research Record 2679(2), 862--878 (2025).
-\work{R. Ammourah, P. Beigi, B. Fan, S. H. Hamdar, J. Hourdos, C.-C. Hsiao, R. James, M. Khajeh-Hosseini, H. S. Mahmassani, D. Monzer, T. Radvand, A. Talebpour, M. Yousefi, and \textbf{Y. Zhang} (alphabetical order)}{Introduction to the Third Generation Simulation Dataset: Data Collection and Trajectory Extraction}{https://doi.org/10.1177/03611981241257257} Transportation Research Record 2679(1), 1768--1784 (2025).
-\work{\textbf{Y. Zhang} and A. Talebpour}{Characterizing Human--Automated Vehicle Interactions: An Investigation into Car-Following Behavior}{https://doi.org/10.1177/03611981231192999} Transportation Research Record 2678(5), 812--826 (2024).
-\end{enumerate}
-\subhead{Conference paper and technical report}
-\begin{enumerate}
-\work{S. Chung, \textbf{Y. Zhang}, and A. Talebpour}{OpenCF: A Standardized Benchmark for Car-Following Model Evaluation}{https://github.com/sungyong-chung/OpenCF-Benchmark} IEEE ITSC, 2026.
-\work{A. Talebpour, \textbf{Y. Zhang}, T. Radvand, and M. Yousefi}{Advancing Self-Enforcing Streets Phase 1: The Relationship Between Roadway Environment and Crash Severity}{https://doi.org/10.36501/0197-9191/24-026} Illinois Center for Transportation, report FHWA-ICT-24-023 (2024).
-\end{enumerate}
-\subhead{Public preprints and working papers}
-\begin{enumerate}
-\work{\textbf{Y. Zhang}, S. Chung, and A. Talebpour}{Graph-Regularized Synthetic Control for Stable Counterfactual Estimation under Donor Redundancy}{https://arxiv.org/abs/2610.24113} arXiv:2610.24113 (2026).
-\work{\textbf{Y. Zhang} and A. Talebpour}{Stochastic Shockwave Dynamics in First-Order Traffic Flow}{https://arxiv.org/abs/2610.23022} arXiv:2610.23022 (2026).
-\work{N. Li, \textbf{Y. Zhang}, P. Liu, D. Monzer, S. Chung, C.-C. Hsiao, A. Talebpour, and Y. (M.) Nie}{Quantifying Distance-Dependent Measurement Errors in Vehicular Trajectory Data Collection}{https://ssrn.com/abstract=7578759} SSRN 7578759 (2026).
-\work{S. Chung, \textbf{Y. Zhang}, N. Li, D. Monzer, and A. Talebpour}{An Empirical Markov Chain Car-Following (MC-CF) Model}{https://arxiv.org/abs/2603.27909} arXiv:2603.27909 (2026).
-\work{\textbf{Y. Zhang}, S. Chung, N. Li, D. Monzer, H. S. Mahmassani, S. H. Hamdar, and A. Talebpour}{Can the Waymo Open Motion Dataset Support Realistic Behavioral Modeling? A Validation Study with Naturalistic Trajectories}{https://arxiv.org/abs/2509.03515} arXiv:2509.03515 (2025, revised 2026).
-\end{enumerate}
-\subhead{Research manuscript}
-\textbf{Y. Zhang}, P. Liu, and A. Talebpour. \emph{Compositional Motion Graphs for Uncertainty-Aware Occluded Trajectory Reasoning} (2026).
 
-\newpage
-\CVsection{Research projects}
-\subhead{Graph-regularized synthetic control}
-Developed a convex estimator for counterfactual outcomes when many donors have similar pre-intervention histories. Derived stability and bias--variance results, implemented an accelerated solver, and tested the method on simulated data, California tobacco sales, and driving trajectories. \href{https://arxiv.org/abs/2610.24113}{Preprint}.
-\subhead{Stochastic traffic shockwaves}
-Modeled how uncertainty in the initial distribution of vehicles propagates through the Lighthill--Whitham--Richards conservation law. With Alireza Talebpour, derived a kinetic balance describing moving congestion fronts under a fixed fundamental diagram. \href{https://arxiv.org/abs/2610.23022}{Preprint}.
-\subhead{OpenCF car-following benchmark}
-Co-authored an open evaluation framework with Sungyong Chung and Alireza Talebpour. OpenCF compares car-following models on held-out trajectories, with measures of short-term prediction, open-loop drift, and collisions. \href{https://github.com/sungyong-chung/OpenCF-Benchmark}{Code and leaderboard}.
-\subhead{Self-enforcing roadways}
-Led applied modeling for an Illinois DOT project on road design and injury severity. Extracted roadside attributes from street-view imagery, linked them to statewide crash records, and modeled how the roadway environment relates to crash outcomes. \href{https://doi.org/10.36501/0197-9191/24-026}{Technical report}.
-\subhead{Automated Vehicles for All (AVA)}
-Built camera, radar, and LiDAR processing pipelines for real-time inference in ROS. Designed workflows to identify safety-critical interactions and integrated perception outputs with vehicle control in on-road experiments. \href{https://github.com/ava-share}{Project code}.
-\subhead{Third Generation Simulation (TGSIM)}
-Led development of a trajectory-extraction pipeline for aerial video. Combined image stabilization, detection, multi-object tracking, smoothing, and quality control to turn 14 hours of footage into more than 11,000 vehicle-kilometers of trajectory data. \href{https://github.com/ylinzhang12/TGSIM-trajectory-pipeline}{Pipeline}.
-\subhead{Energy-aware connected and automated transport (ENACT)}
-Led perception work in collaboration with Argonne National Laboratory. Fused camera, radar, and LiDAR measurements and integrated the resulting vehicle tracks with control algorithms to study energy use, safety, and ride comfort in congestion.
-\CVsection{Methods and tools}
-\textbf{Statistical methods} \quad Causal inference, Bayesian methods, time-series analysis, and experimental design.\par
-\textbf{Programming} \quad Python, SQL, R, C/C++, MATLAB, ROS, Git, Linux, Docker, and \LaTeX.\par
-\textbf{Machine learning} \quad PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, OpenCV, and vision--language models.
+%----------------------------------------------------------------------------------------
+%	PRESENTATIONS
+%----------------------------------------------------------------------------------------
+\section{Conference Presentations}
 
-\newpage
-\CVsection{Conference presentations and participation}
-\subhead{2026}
-\begin{itemize}
-\item \textbf{NeurIPS}, Atlanta, December. Planned attendance as a Top Reviewer.
-\item \textbf{IEEE ITSC}, Naples, September. Co-authored conference paper on OpenCF, the car-following model benchmark.
-\item \textbf{Symposium on Management of Future Motorway and Urban Traffic Systems (MFTS)}, Naples, September. Co-authored podium presentation on the Markov chain car-following model.
-\item \textbf{INFORMS Transportation Science and Logistics Conference}, Cambridge, MA, July. Podium presentation on stochastic shockwave dynamics in first-order traffic flow.
-\item \textbf{Transportation Research Board (TRB) 105th Annual Meeting}, Washington, DC, January. Two posters: validation of the Waymo Open Motion Dataset against naturalistic trajectories, and an experimental study of probabilistic cruise control in congested traffic.
+\textit{Upcoming attendance:} NeurIPS, Atlanta, December 2026.
+
+\begin{refsection}
+
+\subsection*{Invited / Podium Presentations}
+\begin{enumerate}[label={P\arabic*.}, leftmargin=*, itemsep=2pt]
+
+    \item \fullcite{MCCFMFTS2026}
+
+    \item \fullcite{MCCFITSC2026}
+
+        \item \fullcite{podiumZhangTSL2026}
+
+
+  \item \fullcite{podiumZhangINFORMS2025}
+    \item \fullcite{ZhangTRB2024LC}
+  \item \fullcite{podiumZhangTRB2023}
+
+  \item \fullcite{ZhangMID2023}
+
+  \item \fullcite{podiumZhangINFORMS2022}
+
+
+\end{enumerate}
+
+\subsection*{Poster Presentations}
+\begin{enumerate}[label={PP\arabic*.}, leftmargin=*, itemsep=2pt]
+
+    \item  \fullcite{waymoZhangTRB2026}
+
+  \item \fullcite{enactHsiaoTRB2026}
+\item \fullcite{zhang2025coexistence}
+
+  \item \fullcite{radvand2025dynamics}
+
+  \item \fullcite{NachuanNGTS2024}
+
+  \item \fullcite{SherikaTRB2024}
+
+  \item \fullcite{NachuanTRB2024}
+
+  \item \fullcite{ZhangTRBWaymo}
+  \item \fullcite{ZhangTHE2023}
+
+
+  \item \fullcite{ZhangSAFES2022}
+
+
+\end{enumerate}
+
+\end{refsection}
+
+
+\section{Research Projects}
+
+\medskip\noindent \textbf{Graph-SC: Graph-Regularized Synthetic Control}
+\hfill \textit{Corresponding Author} \\
+\textit{Causal ML \& Optimization} \quad \href{https://arxiv.org/abs/2610.24113}{Preprint} \quad \href{https://waymo.com/open/data/motion/}{Waymo data}
+% \href{https://github.com/ylinzhang12/TGSIM-trajectory-pipeline}{Trajectory pipeline} \quad
+\href{https://data.transportation.gov/stories/s/Third-Generation-Simulation-Data-TGSIM-/uwv8-dpvx/}{Dataset}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+\item Proposed Graph-Regularized Synthetic Control, a convex causal estimator that stabilizes counterfactual construction under large, highly correlated donor pools.
+\item Established finite-sample bias–variance bounds and strong convexity–based stability guarantees.
+\item Designed an efficient FISTA-based solver with Laplacian smoothing and soft simplex constraints; proved \(O(1/k^2)\) convergence and linear rates under strong convexity.
+
+\item Empirically reduced estimation variance by 80\% and total MSE to 0.30 in controlled simulations.
 \end{itemize}
-\subhead{2025}
-\begin{itemize}
-\item \textbf{INFORMS Annual Meeting}, Atlanta. Podium presentation on stochastic shockwave dynamics in first-order traffic flow.
-\item \textbf{TRB 104th Annual Meeting}, Washington, DC. Posters on interactions between humans and highly automated vehicles in naturalistic traffic, and on traffic jam formation and dissipation.
+
+\medskip\noindent \textbf{OpenCF: Car-Following Model Benchmark} \hfill \textit{Coauthor} \\
+\href{https://github.com/sungyong-chung/OpenCF-Benchmark}{Code and test data} \quad
+\href{https://sungyong-chung.github.io/OpenCF-Benchmark/}{Leaderboard}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+\item Co-developed a benchmark that tests how well car-following models predict vehicles’ immediate responses and longer trajectories on held-out driving data.
 \end{itemize}
-\subhead{2024}
-\begin{itemize}
-\item \textbf{Next-Generation Transport Systems Conference (NGTS-4)}, West Lafayette, IN. Co-authored poster on complex traffic dynamics in the TGSIM dataset. Best Poster Award.
-\item \textbf{TRB 103rd Annual Meeting}, Washington, DC. Podium presentation on discretionary lane changes. Co-authored posters on conflicts and platoons in weaving sections, lane-specific speed and heavy-vehicle patterns, and differences between human and automated driving decisions.
+
+\medskip\noindent \textbf{Stochastic Traffic Shockwaves} \hfill \textit{Lead Author} \\
+\href{https://arxiv.org/abs/2610.23022}{Preprint} \quad
+\href{https://easychair.org/smart-program/TSLConference2026/}{TSL presentation}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+\item Derived how uncertainty in initial traffic density propagates through a first-order traffic flow model and affects the position of queue boundaries.
 \end{itemize}
-\subhead{2023 and 2022}
-\begin{itemize}
-\item \textbf{Traffic Flow Theory and Characteristics Committee Summer Meeting}, Amsterdam, 2023. Presented a causal analysis of changes in car-following behavior around automated vehicles.
-\item \textbf{TRB 102nd Annual Meeting}, Washington, DC, 2023. Presented work on car-following interactions between human drivers and automated vehicles.
-\item \textbf{Illinois Transportation and Highway Engineering Conference}, 2023, and \textbf{Illinois Transportation Engineering and Safety Conference}, 2022. Posters on the safety implications of mixed-autonomy traffic.
-\item \textbf{INFORMS Annual Meeting}, Indianapolis, 2022. Podium presentation on human--automated vehicle interactions and car-following behavior.
+
+\medskip\noindent \textbf{SER: Self-Enforcing Roadways}
+\hfill \textit{Lead Applied ML Scientist} \\
+\textit{Illinois DOT-funded safety design project} \quad \href{https://doi.org/10.36501/0197-9191/24-026}{Technical report}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+\item Led end-to-end applied ML initiative quantifying how roadway design features influence crash severity across 100K+ statewide crash records.
+\item Built large-scale visual feature extraction pipeline using deep learning segmentation and Vision-Language Models (VLMs) to automatically identify roadway and roadside design attributes from Google Street View imagery.
+\item Leveraged LLM-based semantic classification to standardize heterogeneous roadway feature descriptions and improve feature consistency for downstream modeling.
+\item Developed multinomial crash severity models and counterfactual evaluation framework using Synthetic Control methods to estimate safety impact of proposed design interventions.
+\item Designed quasi-experimental evaluation strategy to prioritize high-leverage safety improvements before pilot deployment.
+\item Identified high-risk infrastructure patterns that informed \$300K+ Phase II funding decisions and statewide policy guidance.
+\item Partnered cross-functionally with engineers, planners, and policy stakeholders to translate model insights into actionable roadway redesign recommendations.
 \end{itemize}
-\CVsection{Professional service}
-Reviewer for ICML, NeurIPS, CoRL, IEEE ITSC, Transportation Research Record, the Transportation Research Board, and the International Journal of Applied Earth Observation and Geoinformation.
+
+\begin{samepage}
+\medskip\noindent \textbf{AVA: Automated Vehicles for All}
+\hfill \textit{ML Production \& Safety Analytics Lead} \\
+\textit{USDOT-funded automated driving test program} \\
+\href{https://github.com/ava-share}{\texttt{github.com/ava-share}}
+\href{https://avadataportal.web.illinois.edu/visualization.html}{\texttt{avadataportal.web.illinois.edu}}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+\item Designed and deployed multimodal ML inference pipelines under real-time latency constraints in ROS production environment.
+\item Built rare-event detection workflows to surface safety-critical driving interactions from large sequential datasets.
+\item Collaborated cross-functionally with engineers and operations teams to evaluate model reliability under field conditions.
+\item Conducted on-road experiments integrating ML outputs into live planning stack.
+\end{itemize}
+\end{samepage}
+\vspace{6pt}
+\medskip\noindent \textbf{TGSIM: Third Generation of SIMulation}
+\hfill \textit{Lead Graduate Research Assistant} \\
+\textit{FHWA-funded trajectory dataset project} \\
+\href{https://github.com/ylinzhang12/TGSIM-trajectory-pipeline}{Trajectory pipeline} \quad
+\href{https://data.transportation.gov/stories/s/Third-Generation-Simulation-Data-TGSIM-/uwv8-dpvx/}{Dataset}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+  \item Designed an end-to-end Python pipeline (PyTorch, OpenCV, NumPy, Pandas) for object detection, multi-object tracking, smoothing, and quality control on aerial video.
+  \item Scaled the system to process 14+ hours of high-definition footage into over 11K vehicle-kilometers of high-fidelity trajectories for mixed-autonomy traffic analysis.
+  \item Built reusable data abstractions and evaluation checks to support rapid experimentation and reproducibility across models.
+\end{itemize}
+
+\medskip\noindent \textbf{ENACT: Energy-Aware Connected and Automated Transport}
+\hfill \textit{Perception Team Lead} \\
+\textit{Collaboration with Argonne National Laboratory} \quad
+\href{https://ict.illinois.edu/news/newsletters/more-newsletters/february-2025/talebpour-drives-energy-efficient-next-generation-vehicles}{Project overview} \quad
+\href{https://vms.taps.anl.gov/events/trb2026/}{TRB poster listing}
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt, partopsep=0pt, parsep=0pt]
+  \item Developed and evaluated sensor-fusion and sequential filtering models for noisy, real-world time-series data.
+  \item Integrated perception outputs with vehicle control to evaluate how different driving strategies and perception settings affect real-world energy consumption.
+  \item Co-authored publications on perception-enabled, energy-aware CAV operation using data from controlled on-road experiments.
+\end{itemize}
+
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+Programming \& Tools & Python, C, C++, ROS, SQL, R, MATLAB, Git, Linux/Unix, Docker, \LaTeX \\[3pt]
+Machine Learning & LLMs/VLMs, PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, OpenCV \\[3pt]
+Data Science & Time-series analysis, causal inference, Bayesian methods, Experimentation \\[3pt]
+Communication & Academic writing, teaching/mentoring, and technical presentations
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%	Service
+%----------------------------------------------------------------------------------------
+\section{Service}
+
+\textbf{Journal and Conference Reviewer}
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+
+  \item Transportation Research Record (TRR), Transportation Research Board (TRB)
+
+      \item The Conference on Robot Learning (CoRL)
+
+    \item The Conference on Neural Information Processing Systems (NeurIPS, Top Reviewer, 2026)
+
+  \item International Conference on Machine Learning (ICML, Gold Reviewer, 2026)
+
+  \item IEEE Intelligent Transportation Systems Conference (ITSC)
+
+  \item International Journal of Applied Earth Observation and Geoinformation
+
+\end{itemize}
+
+
+\vfill
+\center{\footnotesize Last updated: December 2026}
+
 \end{document}
