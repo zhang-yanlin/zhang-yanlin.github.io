@@ -17,7 +17,7 @@ sections:
         * **December 2026** · I was named a NeurIPS Top Reviewer and plan to attend [NeurIPS 2026](https://neurips.cc/Conferences/2026) in Atlanta.
         * **November 2026** · I deposited my doctoral dissertation at the University of Illinois Urbana-Champaign.
         * **October 2026** · We posted preprints on [stochastic traffic shockwaves](/publication/stochastic-shockwaves/), [synthetic control with redundant donors](/publication/graph-sc/), and [distance-dependent errors in vehicle trajectories](/publication/trajectory-measurement-errors/).
-        * **September 2026** · I joined Uber as an Applied Scientist II in Safety Science.
+        * **September 2026** · I joined Uber as an Applied Scientist.
         * **September 2026** · I defended my dissertation, *Uncertainty-Aware Characterization and Modeling of Mixed-Autonomy Traffic*, at Illinois.
         * **September 2026** · Our [OpenCF paper](/publication/opencf/) was shortlisted for the Best Paper Award at IEEE ITSC in Naples. Our group also presented the [Markov chain car-following model](/publication/mc-cf/) at MFTS in Naples.
         * **July 2026** · I presented our work on stochastic shockwave dynamics at the [INFORMS Transportation Science and Logistics Conference](https://mitsloan.mit.edu/faculty/academic-groups/about-2026-transportation-science-and-logistics-conference) at MIT.

@@ -3,7 +3,7 @@ title: Yanlin Zhang
 first_name: Yanlin
 last_name: Zhang
 superuser: true
-role: Applied Scientist II, Safety Science
+role: Applied Scientist
 organizations:
   - name: Uber
     url: https://www.uber.com/
@@ -15,7 +15,7 @@ interests:
   - Stochastic traffic flow
 education:
   courses:
-    - course: Ph.D. research in Transportation Engineering and Computational Science and Engineering
+    - course: Ph.D. in Transportation Engineering
       institution: University of Illinois Urbana-Champaign
       year: defended September 2026
     - course: M.Sc. in Transportation Systems Analysis and Planning
@@ -40,8 +40,8 @@ social:
 highlight_name: true
 ---
 
-I am an Applied Scientist II at Uber, where I work on transportation safety. My research asks how drivers respond to automated vehicles and how those interactions change the movement of traffic.
+I am an Applied Scientist at Uber, where I work on transportation safety. My research asks how drivers respond to automated vehicles and how those interactions change the movement of traffic.
 
 I defended my doctoral dissertation at the University of Illinois Urbana-Champaign in September 2026, advised by Alireza Talebpour. I used vehicle trajectories to study how people follow and pass automated vehicles. That work led me to ask how to [estimate what a driver might have done under different conditions](/project/graph-sc/), and how [uncertainty in traffic density changes where congestion forms](/project/stochastic-shockwaves/).
 
-[Download my CV (PDF)](/uploads/yanlin-zhang-cv.pdf) · Updated December 2026
+*Updated December 2026*
